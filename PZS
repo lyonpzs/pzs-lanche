@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PZS Lanche</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+    header {
+      background: #c40000;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    header img {
+      height: 60px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .status {
+      margin-left: auto;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+      background: #00c853;
+      color: #000;
+    }
+    .hero {
+      padding: 25px 15px;
+      background: linear-gradient(135deg, #ffcc00, #ff6600);
+      color: #000;
+      text-align: center;
+    }
+    .hero h2 {
+      margin-top: 0;
+    }
+    .promo {
+      background: #c40000;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .promo h3 {
+      margin: 0;
+      color: #ffcc00;
+    }
+    .section {
+      padding: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #1e1e1e;
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .card h3 {
+      margin: 5px 0;
+      color: #ffcc00;
+    }
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #00e676;
+    }
+    .btn {
+      display: block;
+      margin: 20px auto;
+      padding: 14px;
+      background: #c40000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      text-align: center;
+      max-width: 300px;
+    }
+    .social {
+      text-align: center;
+      margin: 20px;
+    }
+    .social a {
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo-pzs.png" alt="PZS Lanche Logo" />
+    <h1>PZS LANCHE</h1>
+    <div class="status">ABERTO</div>
+  </header>
+
+  <section class="hero">
+    <h2>🍔 Lanche de verdade, direto da quebrada</h2>
+    <p>Delivery rápido e sabor pesado</p>
+    <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank">📲 Pedir no WhatsApp</a>
+  </section>
+
+  <section class="promo">
+    <h3>🔥 PROMOÇÃO DO DIA</h3>
+    <p>X-Burguer com preço especial!</p>
+  </section>
+
+  <section class="section">
+    <h2>📋 Cardápio</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>X-Burguer</h3>
+        <p>Pão, hambúrguer, queijo</p>
+        <div class="price">R$ 12,00</div>
+        <a class="btn" href="https://wa.me/55SEUNUMERO?text=Quero%20um%20X-Burguer" target="_blank">Pedir esse lanche</a>
+      </div>
+      <div class="card">
+        <h3>X-Salada</h3>
+        <p>Hambúrguer, queijo, salada</p>
+        <div class="price">R$ 14,00</div>
+        <a class="btn" href="https://wa.me/55SEUNUMERO?text=Quero%20um%20X-Salada" target="_blank">Pedir esse lanche</a>
+      </div>
+      <div class="card">
+        <h3>X-Bacon</h3>
+        <p>Hambúrguer, queijo, bacon</p>
+        <div class="price">R$ 16,00</div>
+        <a class="btn" href="https://wa.me/55SEUNUMERO?text=Quero%20um%20X-Bacon" target="_blank">Pedir esse lanche</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="social">
+    <p>📸 Siga no Instagram</p>
+    <a href="https://instagram.com/pzs.lanche" target="_blank">@pzs.lanche</a>
+  </section>
+
+  <footer>
+    <p>© 2026 PZS Lanche</p>
+  </footer>
+
+</body>
+</html>
