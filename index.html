@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | LYON</title>
+    <meta
+      name="description"
+      content="Portfólio pessoal de LYON com seções sobre mim, trabalhos e contato."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topo" id="inicio">
+      <div class="container nav-wrap">
+        <!-- EDITE AQUI: Nome/marca principal no topo -->
+        <a href="#inicio" class="logo">LYON</a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <a href="#sobre">Sobre mim</a>
+          <a href="#trabalhos">Meus trabalhos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <!-- EDITE AQUI: Título e subtítulo principal -->
+          <p class="tag">PORTFÓLIO PESSOAL</p>
+          <h1>Olá, eu sou <span>LYON</span>.</h1>
+          <p class="descricao">
+            Este é um espaço para apresentar minha trajetória, projetos e formas de contato.
+            Personalize os textos e links como quiser.
+          </p>
+          <div class="hero-botoes">
+            <a href="#trabalhos" class="btn btn-principal">Ver trabalhos</a>
+            <a href="#contato" class="btn btn-secundario">Entrar em contato</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="secao">
+        <div class="container grid-duplo">
+          <div>
+            <h2>Sobre mim</h2>
+            <!-- EDITE AQUI: Texto da seção Sobre mim -->
+            <p>
+              Escreva aqui sua apresentação: quem você é, sua área de atuação, experiência,
+              objetivos e diferenciais. Use este espaço para causar uma ótima primeira
+              impressão.
+            </p>
+            <p>
+              Você pode adicionar mais parágrafos, listas e informações relevantes sobre sua
+              carreira e habilidades.
+            </p>
+          </div>
+          <div class="placeholder-imagem" aria-label="Espaço reservado para imagem">
+            <!-- EDITE AQUI: Troque por uma imagem sua -->
+            <p>Adicionar foto / imagem aqui</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="trabalhos" class="secao destaque">
+        <div class="container">
+          <h2>Meus trabalhos</h2>
+          <p class="intro-secao">
+            <!-- EDITE AQUI: Texto de introdução da seção de trabalhos -->
+            Coloque abaixo seus projetos, cases, artes, sites, apps ou qualquer trabalho que
+            queira destacar.
+          </p>
+
+          <div class="cards-trabalhos">
+            <article class="card">
+              <!-- EDITE AQUI: Título, descrição e link do trabalho 1 -->
+              <h3>Projeto 01</h3>
+              <p>Descrição breve do projeto e do seu papel nele.</p>
+              <a href="#" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+            </article>
+
+            <article class="card">
+              <!-- EDITE AQUI: Título, descrição e link do trabalho 2 -->
+              <h3>Projeto 02</h3>
+              <p>Descrição breve do projeto e resultados obtidos.</p>
+              <a href="#" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+            </article>
+
+            <article class="card">
+              <!-- EDITE AQUI: Título, descrição e link do trabalho 3 -->
+              <h3>Projeto 03</h3>
+              <p>Descrição breve do projeto com tecnologias ou processo criativo.</p>
+              <a href="#" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="secao">
+        <div class="container">
+          <h2>Contato</h2>
+          <!-- EDITE AQUI: Texto de contato -->
+          <p class="intro-secao">
+            Quer trabalhar comigo ou trocar uma ideia? Me envie uma mensagem pelos canais
+            abaixo.
+          </p>
+
+          <div class="links-contato">
+            <!-- EDITE AQUI: Atualize os links para seus perfis reais -->
+            <a href="mailto:seuemail@exemplo.com">E-mail</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="container">
+        <!-- EDITE AQUI: Texto do rodapé -->
+        <p>© <span id="ano-atual"></span> LYON. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav');
+
+      menuToggle.addEventListener('click', () => {
+        const aberto = nav.classList.toggle('ativo');
+        menuToggle.setAttribute('aria-expanded', aberto);
+      });
+
+      document.querySelectorAll('.nav a').forEach((link) => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('ativo');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.getElementById('ano-atual').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
